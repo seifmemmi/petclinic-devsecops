@@ -34,3 +34,4 @@ public class PetClinicApplication {
 	}
 
 }
+private static final String GITHUB_TOKEN = "ghp_1234567890abcdef1234567890abcdef1234";
