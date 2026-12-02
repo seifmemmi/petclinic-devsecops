@@ -14,6 +14,10 @@ env:
 
 jobs:
   # 1) Secrets detection (before compilation)
+
+    # 1) Secrets detection (before compilation)
+  # 1) Secrets detection (before compilation)
+
   gitleaks:
     runs-on: ubuntu-latest
     steps:
